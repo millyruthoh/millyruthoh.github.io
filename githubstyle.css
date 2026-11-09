@@ -1,12 +1,10 @@
  body
- {background-color: black;
- }
-/*test*/
-div{
+ {background-color: black; }
+
+.container{
         width: 600px;
-        height: 100px;
         position: absolute;
-        top: 18%;
+        top: 23%;
         left:50%;
         transform: translate(-50%,-50%);
 
@@ -50,10 +48,16 @@ h1{
 
 #picture {
         width: 650px;
-        height: 400px;
+        height: 390px;
         margin: 0;
         position: absolute;
         top: 65%;
         left: 50%;
         transform: translate(-50%,-50%);
+}
+
+.btn:hover {
+    background-color: rgb(47, 253, 252);
+    color: black;
+    cursor: pointer;
 }
