@@ -61,3 +61,20 @@ h1{
     color: black;
     cursor: pointer;
 }
+
+.navbar {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 15px;
+}
+
+.navbar a {
+        color: rgb(47, 253, 252);
+        text-decoration: none;
+        transition: 0.3s;
+}
+
+.navbar a:hover {
+        color: white;
+}
