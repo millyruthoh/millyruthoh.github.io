@@ -105,38 +105,38 @@ h1{
         margin-bottom: 10px;
 }
 
-.cyan {
+#cyan {
         background-color: rgb(47, 253, 252);
 }
 
-.red {
+#red {
         background-color: red;
 }
 
-.navy {
+#navy {
         background-color: navy;
 }
 
-.grey {
+#grey {
         background-color: grey;
 }
 
-.white {
+#white {
         background-color: white;
 }
 
-.pink {
+#pink {
         background-color:pink;
 }
 
-.green {
+#green {
         background-color: green;
 }
 
-.purple {
+#purple {
         background-color: purple;
 }
 
-.yellow {
+#yellow {
         background-color: yellow;
 }
