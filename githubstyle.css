@@ -140,3 +140,13 @@ h1{
 #yellow {
         background-color: yellow;
 }
+
+@keyframes glow {
+        0% {text-shadow: 0 0 5px rgb(47, 253, 252);}
+        50% {text-shadow: 0 0 25px rgb(47, 253, 252);}
+        100% {text-shadow: 0 0 5px rgb(47, 253, 252);}
+}
+
+h1 {
+        animation: glow 2s infinite;
+}
